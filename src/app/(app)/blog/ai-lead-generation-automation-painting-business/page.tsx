@@ -60,7 +60,7 @@ export default function ArticlePage() {
           <p>Once the estimate is accepted and any required deposit is confirmed, update the CRM, schedule the crew and share the approved scope.</p>
           <h3>8. Request feedback</h3>
           <p>After completion, request feedback and referrals. Track enquiries, visits, accepted estimates and booked jobs by source.</p>
-          <Link className="block" href="/contact#contact-form"><Image unoptimized src="/blog-images/painting-contractor-missed-call-follow-up.webp" alt="Missed a call on site? Plan your follow-up" width={1200} height={600} className="h-auto w-full rounded-xl" /></Link>
+          <Link className="block" href="/contact#contact-form"><Image unoptimized src="/blog-images/painting-contractor-missed-call-follow-up-v2.webp" alt="Missed a call on site? Automate follow-ups" width={1200} height={600} className="h-auto w-full rounded-xl" /></Link>
           <h2>Three practical examples</h2>
           <p>A residential company can combine Facebook, phone and website enquiries into a single assessment calendar. A commercial contractor can route multi-surface calculations to a manager for approval. A small crew can turn missed calls into callback tasks while keeping outstanding estimates visible. These are illustrative workflows.</p>
           <h2>Painting business automation options</h2>

@@ -70,7 +70,7 @@ export default function ArticlePage() {
             <tr><td>Customer portal</td><td>Documents and notifications</td></tr>
             <tr><td>Healthcare software</td><td>Controlled records and applicable compliance measures</td></tr>
           </tbody></table></div>
-          <Link className="block" href="/contact#contact-form"><Image unoptimized src="/blog-images/supabase-backend-architecture-review.webp" alt="Can your backend grow with you? Plan your architecture" width={1200} height={600} className="h-auto w-full rounded-xl" /></Link>
+          <Link className="block" href="/contact#contact-form"><Image unoptimized src="/blog-images/supabase-backend-architecture-review-v2.webp" alt="Ready for more users? Plan your backend" width={1200} height={600} className="h-auto w-full rounded-xl" /></Link>
           <h2>Supabase versus Firebase</h2>
           <p>Compare Supabase PostgreSQL with <Link className="underline underline-offset-4" href="https://firebase.google.com/docs/firestore">Cloud Firestore</Link> when choosing between relational SQL and document-oriented queries. Both ecosystems support authentication and live updates. Supabase supports pgvector and self-hosting. Firestore offers managed document storage and vector search. Choose around existing data relationships, application queries and operational responsibilities.</p>
           <h2>Who should you hire?</h2>

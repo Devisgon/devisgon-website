@@ -58,7 +58,7 @@ export default function ArticlePage() {
           <p>Use <Link className="underline underline-offset-4" href="/services/invoice-automation-services">invoice automation</Link> to compare the purchase order, goods receipt and invoice. Send quantity, price, discount and freight differences to finance for review before payment.</p>
           <h3>7. Monitor profitability</h3>
           <p>Compare estimated and actual cost by style. <Link className="underline underline-offset-4" href="/services/api-integration-automation-services">Integrate the procurement workflow</Link> with inventory and accounting so managers can see exceptions and supplier performance.</p>
-          <Link className="block" href="/contact#contact-form"><Image unoptimized src="/blog-images/garment-costing-supplier-review.webp" alt="Where did your margin go? Review your costing workflow" width={1200} height={600} className="h-auto w-full rounded-xl" /></Link>
+          <Link className="block" href="/contact#contact-form"><Image unoptimized src="/blog-images/garment-costing-supplier-review-v2.webp" alt="Where did your margin go? Review garment costs" width={1200} height={600} className="h-auto w-full rounded-xl" /></Link>
           <h2>How $0.80 affects a 5,000-garment order</h2>
           <div className="overflow-x-auto"><table className="w-full text-left [&_td]:border-b [&_td]:p-2 [&_th]:p-2"><thead>
             <tr><th>Component</th><th>Expected per garment</th><th>Actual per garment</th></tr>

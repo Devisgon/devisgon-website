@@ -71,7 +71,7 @@ export default function ArticlePage() {
             <tr><td>Total</td><td>$500</td></tr>
           </tbody></table></div>
           <p>Over 36 months the subscriptions cost $18,000. A $7,500 implementation with $100 monthly infrastructure costs $11,100. The potential difference is $6,900. This assumes equivalent functionality and stable prices, excluding maintenance, migration, taxes and future development.</p>
-          <Link className="block" href="/contact#contact-form"><Image unoptimized src="/blog-images/small-business-workflow-audit.webp" alt="What does rework cost you? Request a workflow audit" width={1200} height={600} className="h-auto w-full rounded-xl" /></Link>
+          <Link className="block" href="/contact#contact-form"><Image unoptimized src="/blog-images/small-business-workflow-audit-v2.webp" alt="What does rework cost you? Request a workflow audit" width={1200} height={600} className="h-auto w-full rounded-xl" /></Link>
           <h2>Devisgon’s approach to small business workflow automation</h2>
           <p>Devisgon is our first choice for a tailored, one-time project without mandatory recurring Devisgon software licensing. Start with discovery, map the current workflow, remove redundant steps and agree the new process. Develop the integrations, dashboards or AI agents, test realistic scenarios and measure results after deployment.</p>
           <h3>Three Devisgon product examples</h3>
