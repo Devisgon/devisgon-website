@@ -216,4 +216,80 @@ export const articleTopics = [
       "/services/mvp-development-startup-services",
     ],
   },
+
+  {
+    "slug": "business-process-optimization-services-pricing",
+    "title": "Business Process Optimization Services & Pricing",
+    "keywords": [
+      "business process optimization services for small businesses pricing",
+      "business process optimization services",
+      "small business workflow automation",
+      "business process automation pricing"
+    ],
+    "pages": [
+      "/services/business-process-automation-services",
+      "/services/invoice-automation-services",
+      "/industries/accounting-firm-software-automation-solutions"
+    ]
+  },
+  {
+    "slug": "web-app-api-vulnerability-assessment-cost",
+    "title": "Web App & API Vulnerability Assessment Cost Guide",
+    "keywords": [
+      "web app and api vulnerability assessment cost",
+      "vulnerability assessment services",
+      "api security assessment",
+      "penetration testing"
+    ],
+    "pages": [
+      "/services/security-testing-vulnerability-assessment-services",
+      "/services/cloud-security-devops-services",
+      "/industries/hotel-management-software-automation-solutions"
+    ]
+  },
+  {
+    "slug": "apparel-purchase-cost-management-automation",
+    "title": "Apparel Purchase Cost Management Automation",
+    "keywords": [
+      "apparel purchase cost management automation solution",
+      "apparel procurement automation",
+      "garment costing",
+      "invoice reconciliation"
+    ],
+    "pages": [
+      "/services/invoice-automation-services",
+      "/services/api-integration-automation-services",
+      "/industries/clothing"
+    ]
+  },
+  {
+    "slug": "ai-lead-generation-automation-painting-business",
+    "title": "AI Lead Generation Automation for Painting Businesses",
+    "keywords": [
+      "ai lead generation automation painting trade business workflow",
+      "ai lead generation automation for painting businesses",
+      "painting contractor automation"
+    ],
+    "pages": [
+      "/services/lead-generation-automation-services",
+      "/services/ai-receptionist-services",
+      "/industries/painter-service-business-automation-solutions"
+    ]
+  },
+  {
+    "slug": "supabase-backend-development-services",
+    "title": "Supabase Backend Development Services for Businesses",
+    "keywords": [
+      "supabase backend",
+      "supabase backend development services",
+      "custom supabase backend development",
+      "pgvector",
+      "supabase row-level security"
+    ],
+    "pages": [
+      "/services/database-management-optimization-services",
+      "/services/api-integration-automation-services",
+      "/industries/education-software-automation-solutions"
+    ]
+  }
 ];
