@@ -63,7 +63,7 @@ export default function ArticlePage() {
           
           
           <p>If analysts frequently combine data in new ways, PostgreSQL or Aurora may be a better starting point. A hybrid system can keep operational state in DynamoDB and reporting data in a <Link className="underline" href="/blog/supabase-backend-development-services">relational backend</Link>.</p>
-          <Link className="block" href="/contact#contact-form"><Image unoptimized src="/blog-images/amazon-dynamodb-development-company-consultation.webp" alt="Can your database scale? Review your architecture" width={1200} height={600} className="h-auto w-full rounded-xl" /></Link>
+          <Image unoptimized src="/blog-images/amazon-dynamodb-development-company-hook.webp" alt="Which key gets the most traffic?" width={1200} height={600} className="h-auto w-full rounded-xl" />
           <h2>Our first choice for a custom AWS implementation</h2>
           <p>Devisgon can scope <Link className="underline" href="/services/aws-devops-cloud-infrastructure-services">AWS infrastructure</Link> and <Link className="underline" href="/services/database-management-optimization-services">database optimisation</Link> together or review one existing workload. The work can cover seven areas.</p>
           <p>1. Map item sizes, read and write frequency, keys, indexes and expected peaks.</p>
@@ -97,6 +97,7 @@ export default function ArticlePage() {
           <p>Yes, after assessing query patterns. Start with one representative workflow and verify results before cutover.</p>
           <h3>Can I request optimisation alone?</h3>
           <p>Yes. Bring your busiest queries, peak request rates and current cost concerns to the architecture consultation.</p>
+          <Link className="block" href="/contact#contact-form"><Image unoptimized src="/blog-images/amazon-dynamodb-development-company-consultation.webp" alt="Can your database scale? Review your architecture" width={1200} height={600} className="h-auto w-full rounded-xl" /></Link>
           <Link href="/contact#contact-form" className="inline-block rounded-lg bg-[#40005B] px-6 py-3 font-semibold text-white">Book a DynamoDB architecture consultation</Link>
           <p><a href="mailto:info@devisgon.com">info@devisgon.com</a> · <a href="https://wa.me/923316944411">WhatsApp +92 331 6944411</a></p>
         </article>

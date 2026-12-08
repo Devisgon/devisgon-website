@@ -62,7 +62,7 @@ export default function ArticlePage() {
           <p>7. Launch to a small group with a way to get help.</p>
           <p>8. Review completion, repeat usage, paid conversion and customer feedback before adding features.</p>
           <p>A narrower scope can reduce initial costs and shorten the path to a pilot. A live demonstration and evidence of repeat use also give investors something concrete to evaluate.</p>
-          <Link className="block" href="/contact#contact-form"><Image unoptimized src="/blog-images/mvp-development-for-saas-startups-consultation.webp" alt="What will users pay for? Plan your MVP" width={1200} height={600} className="h-auto w-full rounded-xl" /></Link>
+          <Image unoptimized src="/blog-images/mvp-development-for-saas-startups-hook.webp" alt="Will they come back?" width={1200} height={600} className="h-auto w-full rounded-xl" />
           <h2>How much does SaaS MVP development cost?</h2>
           <div className="overflow-x-auto"><table className="w-full text-base"><thead><tr><th className="border p-3 text-left">MVP type</th><th className="border p-3 text-left">Illustrative USD budget</th><th className="border p-3 text-left">Indicative timeline</th></tr></thead><tbody><tr><td className="border p-3 text-left">Basic functional MVP</td><td className="border p-3 text-left">$3,000–$8,000</td><td className="border p-3 text-left">3–6 weeks</td></tr><tr><td className="border p-3 text-left">Intermediate SaaS MVP</td><td className="border p-3 text-left">$8,000–$20,000</td><td className="border p-3 text-left">6–12 weeks</td></tr><tr><td className="border p-3 text-left">Advanced SaaS MVP</td><td className="border p-3 text-left">$20,000–$50,000+</td><td className="border p-3 text-left">12–20+ weeks</td></tr><tr><td className="border p-3 text-left">AI-powered SaaS MVP</td><td className="border p-3 text-left">$10,000–$40,000+</td><td className="border p-3 text-left">6–16+ weeks</td></tr></tbody></table></div>
           
@@ -94,6 +94,7 @@ export default function ArticlePage() {
           <p>Include it when it improves the core task. Test output quality, correction time and cost per completed task.</p>
           <h3>Can the MVP grow?</h3>
           <p>Yes. Review <Link className="underline" href="/services/saas-development-cloud-application-services">SaaS architecture</Link>, database performance and operational costs as usage grows. Bring one customer workflow and your most important unanswered question to discovery.</p>
+          <Link className="block" href="/contact#contact-form"><Image unoptimized src="/blog-images/mvp-development-for-saas-startups-consultation.webp" alt="What will users pay for? Plan your MVP" width={1200} height={600} className="h-auto w-full rounded-xl" /></Link>
           <Link href="/contact#contact-form" className="inline-block rounded-lg bg-[#40005B] px-6 py-3 font-semibold text-white">Book a SaaS MVP discovery consultation</Link>
           <p><a href="mailto:info@devisgon.com">info@devisgon.com</a> · <a href="https://wa.me/923316944411">WhatsApp +92 331 6944411</a></p>
         </article>

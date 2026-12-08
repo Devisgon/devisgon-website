@@ -57,7 +57,7 @@ export default function ArticlePage() {
           <p>Connect each campaign to trial attendance and paid membership. Compare the number of paying members per campaign and respect marketing preferences when promoting seasonal programmes.</p>
           <h3>8. Give managers a useful dashboard</h3>
           <p>Use <Link className="underline" href="/services/analytics-automation-dashboard-services">automated reporting</Link> to compare active plans, registrations, cancellations, outstanding payments, trial conversions, retention, class utilisation and trainer availability. Include the last update time so managers can spot stale figures.</p>
-          <Link className="block" href="/contact#contact-form"><Image unoptimized src="/blog-images/ai-automation-gym-management-consultation.webp" alt="Missing renewals? Automate reminders" width={1200} height={600} className="h-auto w-full rounded-xl" /></Link>
+          <Image unoptimized src="/blog-images/ai-automation-gym-management-hook.webp" alt="Who fills the last spot?" width={1200} height={600} className="h-auto w-full rounded-xl" />
           <h2>Three ways to start</h2>
           <p>These scenarios illustrate possible implementations. They describe no measured client outcomes.</p>
           <h3>A studio with one receptionist</h3>
@@ -83,6 +83,7 @@ export default function ArticlePage() {
           <p>Check whether your CRM, membership platform and payment provider support the required APIs or webhooks. Test updates in both directions.</p>
           <h3>Can a small studio start with one feature?</h3>
           <p>Yes. Bring your current booking or renewal process to a consultation and choose one outcome to measure before expanding.</p>
+          <Link className="block" href="/contact#contact-form"><Image unoptimized src="/blog-images/ai-automation-gym-management-consultation.webp" alt="Missing renewals? Automate reminders" width={1200} height={600} className="h-auto w-full rounded-xl" /></Link>
           <Link href="/contact#contact-form" className="inline-block rounded-lg bg-[#40005B] px-6 py-3 font-semibold text-white">Book a Gym Automation Consultation</Link>
           <p><a href="mailto:info@devisgon.com">info@devisgon.com</a> · <a href="https://wa.me/923316944411">WhatsApp +92 331 6944411</a></p>
         </article>

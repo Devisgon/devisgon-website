@@ -59,7 +59,7 @@ export default function ArticlePage() {
           <p>7. Notify the estimator and attach the summary to the <Link className="underline" href="/services/sales-automation-crm-services">sales CRM</Link>.</p>
           <p>8. Assign a callback if the calendar fails or a customer needs human help.</p>
           <p>A caller who asks for a firm price may need an inspection. Let the assistant explain approved price ranges and leave the final quote to the contractor.</p>
-          <Link className="block" href="/contact#contact-form"><Image unoptimized src="/blog-images/ai-receptionist-for-painters-consultation.webp" alt="Busy on site? Book more estimates" width={1200} height={600} className="h-auto w-full rounded-xl" /></Link>
+          <Image unoptimized src="/blog-images/ai-receptionist-for-painters-hook.webp" alt="What did the caller need?" width={1200} height={600} className="h-auto w-full rounded-xl" />
           <h2>Human reception and AI coverage</h2>
           <div className="overflow-x-auto"><table className="w-full text-base"><thead><tr><th className="border p-3 text-left">Task</th><th className="border p-3 text-left">Human receptionist</th><th className="border p-3 text-left">Configured AI receptionist</th></tr></thead><tbody><tr><td className="border p-3 text-left">Availability</td><td className="border p-3 text-left">Staffed hours</td><td className="border p-3 text-left">Can include overflow and after-hours calls</td></tr><tr><td className="border p-3 text-left">Simultaneous calls</td><td className="border p-3 text-left">Staffing dependent</td><td className="border p-3 text-left">Provider capacity dependent</td></tr><tr><td className="border p-3 text-left">Qualification</td><td className="border p-3 text-left">Judgement and training</td><td className="border p-3 text-left">Approved questions and rules</td></tr><tr><td className="border p-3 text-left">Scheduling and CRM</td><td className="border p-3 text-left">Manual or integrated</td><td className="border p-3 text-left">Connected calendar and record updates</td></tr><tr><td className="border p-3 text-left">Costs</td><td className="border p-3 text-left">Staff time</td><td className="border p-3 text-left">Development and running costs</td></tr></tbody></table></div>
           
@@ -94,6 +94,7 @@ export default function ArticlePage() {
           <p>Yes, with calendar access and booking rules. Test overlapping requests for the same slot before launch.</p>
           <h3>Is this useful for a solo painter?</h3>
           <p>Start with overflow calls and callbacks. Bring your service areas, opening hours and a typical estimate request to the consultation.</p>
+          <Link className="block" href="/contact#contact-form"><Image unoptimized src="/blog-images/ai-receptionist-for-painters-consultation.webp" alt="Busy on site? Book more estimates" width={1200} height={600} className="h-auto w-full rounded-xl" /></Link>
           <Link href="/contact#contact-form" className="inline-block rounded-lg bg-[#40005B] px-6 py-3 font-semibold text-white">Book an AI receptionist consultation</Link>
           <p><a href="mailto:info@devisgon.com">info@devisgon.com</a> · <a href="https://wa.me/923316944411">WhatsApp +92 331 6944411</a></p>
         </article>
