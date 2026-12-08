@@ -1,3 +1,8 @@
+import batchGuide0 from "@/data/english_data/ai-automation-gym-management.json";
+import batchGuide1 from "@/data/english_data/ai-receptionist-for-painters.json";
+import batchGuide2 from "@/data/english_data/mvp-development-for-saas-startups.json";
+import batchGuide3 from "@/data/english_data/amazon-dynamodb-development-company.json";
+import batchGuide4 from "@/data/english_data/business-automation-software-development.json";
 import supabaseBackend from "@/data/english_data/supabase-backend-development-services.json";
 import paintingLeads from "@/data/english_data/ai-lead-generation-automation-painting-business.json";
 import apparelCosts from "@/data/english_data/apparel-purchase-cost-management-automation.json";
@@ -72,7 +77,7 @@ const getPublishedBlogs = unstable_cache(
 export default async function BlogListPage({ limit }: BlogListPageProps = {}) {
   const lang = await getCachedLanguage();
   const cmsBlogs = await getPublishedBlogs(lang, limit);
-  const guides = [processPricing, securityBudget, apparelCosts, paintingLeads, supabaseBackend, designServiceGuide, infraServiceGuide, trainingServiceGuide, awsServiceGuide, mvpServiceGuide, databaseGuide, proposalGuide, psychGuide, grainGuide, hotelGuide, analyticsGuide, demandGuide, discoveryGuide, lowCodeGuide, wireframingGuide, hvacGuide];
+  const guides = [batchGuide0, batchGuide1, batchGuide2, batchGuide3, batchGuide4, processPricing, securityBudget, apparelCosts, paintingLeads, supabaseBackend, designServiceGuide, infraServiceGuide, trainingServiceGuide, awsServiceGuide, mvpServiceGuide, databaseGuide, proposalGuide, psychGuide, grainGuide, hotelGuide, analyticsGuide, demandGuide, discoveryGuide, lowCodeGuide, wireframingGuide, hvacGuide];
   guides.push(prototypeServices, manualTesting, mobileBackend, computerVision);
   const guideSlugs = new Set(guides.map((guide) => guide.slug));
   const blogs = [...guides, ...cmsBlogs.filter((blog) => !guideSlugs.has(blog.slug))]
