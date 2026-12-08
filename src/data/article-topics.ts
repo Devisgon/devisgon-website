@@ -1,5 +1,101 @@
 // Each guide connects the services and industries that illustrate its subject.
 export const articleTopics = [
+{
+  "slug": "ai-automation-gym-management",
+  "title": "Gym Automation",
+  "keywords": [
+    "gym automation",
+    "ai automation for gym management",
+    "gym management automation",
+    "ai gym management software",
+    "fitness business automation",
+    "automated gym membership management",
+    "ai receptionist for gyms",
+    "gym lead generation automation"
+  ],
+  "pages": [
+    "/services/voice-agent-development-services",
+    "/industries/gym-fitness-management-software-solutions",
+    "/services/analytics-automation-dashboard-services"
+  ]
+},
+{
+  "slug": "ai-receptionist-for-painters",
+  "title": "AI Receptionist for Painters",
+  "keywords": [
+    "ai receptionist for painters",
+    "ai receptionist for painting contractors",
+    "ai answering service for painters",
+    "painting business automation",
+    "ai voice agent for painters",
+    "automated painting estimate booking",
+    "ai receptionist for small painting businesses"
+  ],
+  "pages": [
+    "/services/voice-agent-development-services",
+    "/services/sales-automation-crm-services",
+    "/industries/painter-service-business-automation-solutions"
+  ]
+},
+{
+  "slug": "mvp-development-for-saas-startups",
+  "title": "MVP Development for SaaS Startups",
+  "keywords": [
+    "mvp development for saas startups",
+    "saas mvp development services",
+    "custom mvp development",
+    "saas product development",
+    "mvp development company",
+    "startup software development",
+    "mvp development for non-technical founders",
+    "affordable saas mvp development",
+    "custom saas development for startups"
+  ],
+  "pages": [
+    "/industries/consulting-business-software-automation-solutions",
+    "/services/mvp-development-startup-services",
+    "/services/saas-development-cloud-application-services"
+  ]
+},
+{
+  "slug": "amazon-dynamodb-development-company",
+  "title": "Amazon DynamoDB Development",
+  "keywords": [
+    "amazon dynamodb development company",
+    "amazon dynamodb development services",
+    "aws dynamodb developers",
+    "dynamodb consulting services",
+    "dynamodb database design",
+    "aws database development",
+    "dynamodb migration services",
+    "nosql database development",
+    "serverless application development"
+  ],
+  "pages": [
+    "/industries/hotel-management-software-automation-solutions",
+    "/services/aws-devops-cloud-infrastructure-services",
+    "/services/database-management-optimization-services"
+  ]
+},
+{
+  "slug": "business-automation-software-development",
+  "title": "Business Automation Software",
+  "keywords": [
+    "business automation software development",
+    "custom business automation software",
+    "business process automation services",
+    "ai business automation",
+    "workflow automation development",
+    "enterprise automation solutions",
+    "business automation software development company",
+    "hire automation developers"
+  ],
+  "pages": [
+    "/services/business-process-automation-services",
+    "/services/invoice-automation-services",
+    "/industries/accounting-firm-software-automation-solutions"
+  ]
+},
   {
     slug: "ai-proposal-automation-solutions-for-agencies",
     title: "How agencies automate proposals",

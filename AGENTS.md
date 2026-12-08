@@ -575,3 +575,4 @@ The five-step ProjectEnquiry stays in the hero. FlowRoute measures the homepage 
 - 2026-11-27: Added five service guides with contextual industry links, precompressed artwork and contact-form CTAs. The AWS and MVP guides use their requested root URLs.
 - 2026-12-06: Registered process pricing, security budgeting, procurement, painting and Supabase guides in the listing and related topics with article and breadcrumb schema.
 - 2026-12-06: Replaced five guide covers and contact banners with mobile-readable WebP artwork.
+- 2026-12-08: Added gym, painter reception, SaaS MVP, DynamoDB and business automation guides to static blog routes, listings and related service and industry topics.
