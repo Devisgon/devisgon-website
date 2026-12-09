@@ -1,6 +1,94 @@
 // Each guide connects the services and industries that illustrate its subject.
 export const articleTopics = [
 {
+  "slug": "saas-mvp-development-services",
+  "title": "SaaS MVP Development",
+  "keywords": [
+    "saas mvp development services",
+    "saas mvp development company",
+    "custom saas mvp development",
+    "mvp development for startups",
+    "saas product development services",
+    "affordable mvp development",
+    "ai saas development services"
+  ],
+  "pages": [
+    "/industries/consulting-business-software-automation-solutions",
+    "/services/mvp-development-startup-services",
+    "/services/saas-development-cloud-application-services"
+  ]
+},
+{
+  "slug": "ai-meeting-assistant-bookkeeping-firms",
+  "title": "AI Meeting Assistant for Bookkeepers",
+  "keywords": [
+    "ai meeting assistant for bookkeeping firms",
+    "ai meeting assistant for accountants",
+    "ai bookkeeping automation",
+    "accounting workflow automation",
+    "automated meeting notes",
+    "bookkeeping practice automation"
+  ],
+  "pages": [
+    "/industries/accounting-firm-software-automation-solutions",
+    "/services/invoice-automation-services",
+    "/services/ai-agent-development-automation-services",
+    "/services/api-integration-automation-services"
+  ]
+},
+{
+  "slug": "ai-property-management-software",
+  "title": "AI Property Management Software",
+  "keywords": [
+    "ai property management software",
+    "ai for property management",
+    "property management automation",
+    "ai real estate software",
+    "rental management automation",
+    "ai-powered tenant management system"
+  ],
+  "pages": [
+    "/services/voice-agent-development-services",
+    "/services/analytics-automation-dashboard-services",
+    "/industries/property-management-software-automation-solutions"
+  ]
+},
+{
+  "slug": "bread-cake-manufacturing-software",
+  "title": "Bread & Cake Manufacturing Software",
+  "keywords": [
+    "bread and cake manufacturing software",
+    "bakery manufacturing software",
+    "bakery erp software",
+    "bakery production management software",
+    "bakery inventory management software",
+    "food manufacturing automation"
+  ],
+  "pages": [
+    "/services/analytics-automation-dashboard-services",
+    "/industries/bakery-software-automation-solutions",
+    "/services/business-process-automation-services"
+  ]
+},
+{
+  "slug": "mobile-app-backend-integration-services",
+  "title": "Mobile App Backend Integration",
+  "keywords": [
+    "mobile app backend integration services",
+    "mobile app backend development services",
+    "custom mobile app backend",
+    "mobile api integration",
+    "backend integration company",
+    "mobile app database integration",
+    "backend development for android and ios"
+  ],
+  "pages": [
+    "/services/api-integration-automation-services",
+    "/services/database-management-optimization-services",
+    "/industries/hotel-management-software-automation-solutions"
+  ]
+},
+{
   "slug": "ai-automation-gym-management",
   "title": "Gym Automation",
   "keywords": [
