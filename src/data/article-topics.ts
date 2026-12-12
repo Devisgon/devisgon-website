@@ -1,6 +1,76 @@
 // Each guide connects the services and industries that illustrate its subject.
 export const articleTopics = [
 {
+  "slug": "demandsphere-platform-features",
+  "title": "7 Key Features of DemandSphere: SEO Platform Guide",
+  "keywords": [
+    "What are the key features of the DemandSphere platform",
+    "DemandSphere platform features",
+    "DemandSphere alternatives",
+    "Enterprise SEO analytics software",
+    "Search visibility monitoring"
+  ],
+  "pages": [
+    "/blog/dashboard-development-company"
+  ]
+},
+{
+  "slug": "ai-voice-agent-development-services",
+  "title": "AI Voice Agent Development Services for Businesses",
+  "keywords": [
+    "AI voice agent development services",
+    "Custom AI voice agent development",
+    "AI phone agent development",
+    "AI appointment booking assistant",
+    "AI voice agent CRM integration"
+  ],
+  "pages": [
+    "/services/voice-agent-development-services"
+  ]
+},
+{
+  "slug": "power-automate-services",
+  "title": "Power Automate Services for Custom Business Automation",
+  "keywords": [
+    "Power Automate services",
+    "Microsoft Power Automate consulting services",
+    "Power Automate desktop automation",
+    "SharePoint workflow automation",
+    "Power Automate approval workflows"
+  ],
+  "pages": [
+    "/blog/accounting-workflow-automation-software"
+  ]
+},
+{
+  "slug": "dashboard-development-company",
+  "title": "Dashboard Development Company – Custom Business Dashboards",
+  "keywords": [
+    "Dashboard development company",
+    "Custom dashboard development services",
+    "Business intelligence dashboard development",
+    "KPI dashboard development services",
+    "White-label dashboard development"
+  ],
+  "pages": [
+    "/blog/nestjs-development-agency"
+  ]
+},
+{
+  "slug": "ai-proposal-automation-solutions-for-agencies",
+  "title": "7 Best AI Proposal Automation Solutions for Agencies in 2027",
+  "keywords": [
+    "AI proposal automation solutions for agencies",
+    "AI proposal automation software",
+    "Agency workflow automation",
+    "CRM proposal automation",
+    "AI-powered RFP response automation"
+  ],
+  "pages": [
+    "/blog/power-automate-services"
+  ]
+},
+{
   "slug": "odoo-erp-development",
   "title": "Custom Odoo ERP Development",
   "keywords": [
