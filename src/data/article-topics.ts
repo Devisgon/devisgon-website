@@ -1,6 +1,146 @@
 // Each guide connects the services and industries that illustrate its subject.
 export const articleTopics = [
 {
+  "slug": "odoo-erp-development",
+  "title": "Custom Odoo ERP Development",
+  "keywords": [
+    "Odoo ERP development",
+    "Odoo ERP development services",
+    "Odoo ERP development company",
+    "Custom Odoo development services",
+    "Odoo ERP implementation",
+    "Odoo ERP customisation",
+    "Odoo module development",
+    "Odoo ERP integration services",
+    "Odoo migration services",
+    "Odoo ERP for small businesses",
+    "Odoo ERP for manufacturing",
+    "Odoo inventory management development",
+    "Odoo business automation",
+    "Custom ERP software development",
+    "Odoo Community development",
+    "Odoo Enterprise customisation",
+    "Odoo CRM integration",
+    "Affordable Odoo ERP development",
+    "Odoo ERP consulting services"
+  ],
+  "pages": [
+    "/services/api-integration-automation-services"
+  ]
+},
+{
+  "slug": "catering-operations-automation",
+  "title": "Catering Operations Automation",
+  "keywords": [
+    "Catering operations automation",
+    "Catering management software",
+    "Catering business automation",
+    "Custom catering management software",
+    "Catering order management system",
+    "AI catering software",
+    "Catering inventory management software",
+    "Catering workflow automation",
+    "Catering quotation software",
+    "Event catering management system",
+    "Commercial kitchen automation",
+    "Catering scheduling software",
+    "Catering ERP software",
+    "Catering business management solutions",
+    "Catering production planning software",
+    "Catering delivery management system",
+    "Food service automation software",
+    "Catering cost management software",
+    "Catering software development company",
+    "Catering CRM software",
+    "Automated catering booking system",
+    "Catering software without monthly subscriptions"
+  ],
+  "pages": [
+    "/industries/catering-business-software-automation-solutions"
+  ]
+},
+{
+  "slug": "ai-customer-service-automation-hvac-companies",
+  "title": "AI Customer Service for HVAC",
+  "keywords": [
+    "AI to automate customer service for HVAC companies",
+    "AI customer service automation for HVAC",
+    "AI receptionist for HVAC companies",
+    "HVAC customer service automation",
+    "HVAC AI answering service",
+    "AI phone answering for HVAC contractors",
+    "HVAC appointment scheduling automation",
+    "AI chatbot for HVAC businesses",
+    "HVAC dispatch automation software",
+    "HVAC lead management automation",
+    "AI virtual receptionist for HVAC",
+    "HVAC CRM automation",
+    "HVAC missed call automation",
+    "Custom HVAC automation software",
+    "AI-powered HVAC customer support",
+    "HVAC business process automation",
+    "24/7 HVAC answering system"
+  ],
+  "pages": [
+    "/industries/hvac-service-business-automation-solutions"
+  ]
+},
+{
+  "slug": "nestjs-development-agency",
+  "title": "NestJS Development Agency",
+  "keywords": [
+    "NestJS development agency",
+    "NestJS development services",
+    "Custom NestJS development services",
+    "NestJS development company",
+    "Hire NestJS developers",
+    "NestJS backend development",
+    "NestJS API development services",
+    "NestJS microservices development",
+    "NestJS enterprise application development",
+    "NestJS SaaS development",
+    "Node.js backend development agency",
+    "TypeScript development company",
+    "NestJS REST API development",
+    "NestJS GraphQL development",
+    "NestJS application migration",
+    "Outsource NestJS development",
+    "NestJS software development company",
+    "Scalable backend development services",
+    "Custom backend development agency",
+    "NestJS MVP development"
+  ],
+  "pages": [
+    "/services/saas-development-cloud-application-services"
+  ]
+},
+{
+  "slug": "accounting-workflow-automation-software",
+  "title": "Accounting Workflow Automation",
+  "keywords": [
+    "Accounting workflow automation software",
+    "Accounting process automation",
+    "Accounting workflow automation solutions",
+    "AI accounting automation software",
+    "Custom accounting software development",
+    "Automated bookkeeping software",
+    "Accounts payable automation",
+    "Accounts receivable automation",
+    "Financial workflow management software",
+    "Accounting automation for small businesses",
+    "Accounting firm workflow automation",
+    "Invoice processing automation",
+    "Financial reconciliation software",
+    "AI-powered financial automation",
+    "Accounting software integration services",
+    "Automated financial reporting",
+    "Custom finance management software"
+  ],
+  "pages": [
+    "/services/invoice-automation-services"
+  ]
+},
+{
   "slug": "saas-mvp-development-services",
   "title": "SaaS MVP Development",
   "keywords": [

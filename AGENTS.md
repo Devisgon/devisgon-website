@@ -579,3 +579,4 @@ The five-step ProjectEnquiry stays in the hero. FlowRoute measures the homepage 
 
 - 2026-12-08: Guides 26–30 use three distinct WebP images each. Include a cover, an in-article hook and a linked closing CTA in each new guide.
 - 2026-12-09: Registered five static guides for SaaS MVP services, bookkeeping, property management, bakery manufacturing and mobile integration with three WebPs each and related links.
+- 2026-12-11: Added English blog guides 36–40 for Odoo, catering, HVAC, NestJS and accounting, each with three pre-optimised WebPs, a static route and a topic index entry.
