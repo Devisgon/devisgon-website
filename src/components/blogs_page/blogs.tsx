@@ -1,3 +1,8 @@
+import demandSphereGuide from "@/data/english_data/demandsphere-platform-features.json";
+import voiceAgentGuide from "@/data/english_data/ai-voice-agent-development-services.json";
+import powerAutomateGuide from "@/data/english_data/power-automate-services.json";
+import dashboardGuide from "@/data/english_data/dashboard-development-company.json";
+import proposalGuide from "@/data/english_data/ai-proposal-automation-solutions-for-agencies.json";
 import odooErp from "@/data/english_data/odoo-erp-development.json";
 import cateringOperations from "@/data/english_data/catering-operations-automation.json";
 import hvacCustomerService from "@/data/english_data/ai-customer-service-automation-hvac-companies.json";
@@ -87,7 +92,7 @@ const getPublishedBlogs = unstable_cache(
 export default async function BlogListPage({ limit }: BlogListPageProps = {}) {
   const lang = await getCachedLanguage();
   const cmsBlogs = await getPublishedBlogs(lang, limit);
-  const guides = [odooErp, cateringOperations, hvacCustomerService, nestDevelopment, accountingWorkflows, guideDec0, guideDec1, guideDec2, guideDec3, guideDec4, batchGuide0, batchGuide1, batchGuide2, batchGuide3, batchGuide4, processPricing, securityBudget, apparelCosts, paintingLeads, supabaseBackend, designServiceGuide, infraServiceGuide, trainingServiceGuide, awsServiceGuide, mvpServiceGuide, databaseGuide, proposalGuide, psychGuide, grainGuide, hotelGuide, analyticsGuide, demandGuide, discoveryGuide, lowCodeGuide, wireframingGuide, hvacGuide];
+  const guides = [demandSphereGuide, voiceAgentGuide, powerAutomateGuide, dashboardGuide, proposalGuide, odooErp, cateringOperations, hvacCustomerService, nestDevelopment, accountingWorkflows, guideDec0, guideDec1, guideDec2, guideDec3, guideDec4, batchGuide0, batchGuide1, batchGuide2, batchGuide3, batchGuide4, processPricing, securityBudget, apparelCosts, paintingLeads, supabaseBackend, designServiceGuide, infraServiceGuide, trainingServiceGuide, awsServiceGuide, mvpServiceGuide, databaseGuide, proposalGuide, psychGuide, grainGuide, hotelGuide, analyticsGuide, demandGuide, discoveryGuide, lowCodeGuide, wireframingGuide, hvacGuide];
   guides.push(prototypeServices, manualTesting, mobileBackend, computerVision);
   const guideSlugs = new Set(guides.map((guide) => guide.slug));
   const blogs = [...guides, ...cmsBlogs.filter((blog) => !guideSlugs.has(blog.slug))]
