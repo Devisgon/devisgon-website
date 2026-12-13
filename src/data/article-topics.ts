@@ -1,6 +1,76 @@
 // Each guide connects the services and industries that illustrate its subject.
 export const articleTopics = [
 {
+  "slug": "ai-for-hvac-companies",
+  "title": "AI for HVAC Companies: How to Automate Calls, Scheduling and Operations",
+  "keywords": [
+    "AI for HVAC companies",
+    "HVAC business automation",
+    "HVAC dispatch automation",
+    "HVAC estimate automation",
+    "AI receptionist for HVAC companies"
+  ],
+  "pages": [
+    "/industries/hvac-service-business-automation-solutions"
+  ]
+},
+{
+  "slug": "how-ai-is-helping-electrical-companies",
+  "title": "How AI Is Helping Electrical Companies Save Time, Reduce Costs and Grow",
+  "keywords": [
+    "How AI is helping electrical companies",
+    "AI for electricians",
+    "Electrical business automation",
+    "AI electrical estimating software",
+    "Electrical invoice automation"
+  ],
+  "pages": [
+    "/services/voice-agent-development-services"
+  ]
+},
+{
+  "slug": "ai-automation-for-plumbing-businesses",
+  "title": "How AI and Automation Are Helping Plumbing Businesses Grow",
+  "keywords": [
+    "AI for plumbing businesses",
+    "Plumbing business automation",
+    "AI receptionist for plumbers",
+    "Automated plumbing estimates",
+    "Plumbing dispatch software"
+  ],
+  "pages": [
+    "/services/invoice-automation-services"
+  ]
+},
+{
+  "slug": "automation-for-mechanics",
+  "title": "What Automations Can Be Implemented Into My Mechanic Trade?",
+  "keywords": [
+    "Automation for mechanics",
+    "Auto repair shop automation",
+    "Mobile mechanic automation",
+    "Garage management automation",
+    "Auto repair estimate automation"
+  ],
+  "pages": [
+    "/blog/dashboard-development-company"
+  ]
+},
+{
+  "slug": "trade-business-automation",
+  "title": "What Automations Can Be Implemented Into Trade Businesses?",
+  "keywords": [
+    "Trade business automation",
+    "AI automation for trade businesses",
+    "Automation for contractors",
+    "Automated job scheduling",
+    "Field service automation"
+  ],
+  "pages": [
+    "/blog/business-automation-software-development"
+  ]
+},
+{
   "slug": "demandsphere-platform-features",
   "title": "7 Key Features of DemandSphere: SEO Platform Guide",
   "keywords": [

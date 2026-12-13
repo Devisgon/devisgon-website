@@ -581,3 +581,4 @@ The five-step ProjectEnquiry stays in the hero. FlowRoute measures the homepage 
 - 2026-12-09: Registered five static guides for SaaS MVP services, bookkeeping, property management, bakery manufacturing and mobile integration with three WebPs each and related links.
 - 2026-12-11: Added English blog guides 36–40 for Odoo, catering, HVAC, NestJS and accounting, each with three pre-optimised WebPs, a static route and a topic index entry.
 - 2026-12-12: Registered articles 41–45 with three optimised WebPs each and inline explanatory figures, including an interactive dashboard cost calculator. Include section-specific diagrams or charts alongside the three standard images where they clarify a workflow, decision or numerical example.
+- 2026-12-13: Added English guides 46–50 covering HVAC, electrical, plumbing, mechanic and trade automation, with three WebPs and an explanatory workflow per guide.
