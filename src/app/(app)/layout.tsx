@@ -87,13 +87,7 @@ export default async function RootLayout({
     <html lang={language} dir={direction} className="scroll-smooth">
       <head>
         <Script id="devisgon-consent-default" strategy="beforeInteractive" dangerouslySetInnerHTML={{ __html: CONSENT_BOOTSTRAP }} />
-        <Script
-          id="google-adsense"
-          async
-          strategy="afterInteractive"
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1475874554282017"
-          crossOrigin="anonymous"
-        />
+        <meta name="google-adsense-account" content="ca-pub-1475874554282017" />
       </head>
       <body className={`${geistSans.variable} ${geistMono.variable} font-sans antialiased`}>
         <script id="temporary-local-theme" dangerouslySetInnerHTML={{ __html: `
