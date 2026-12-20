@@ -28,11 +28,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   ...MAIN_SITE_METADATA,
-  verification: {
-    other: {
-      "msvalidate.01": "7395FE97494B8D13871BB0B96853B25C",
-    },
-  },
+  verification: { other: { "msvalidate.01": "7395FE97494B8D13871BB0B96853B25C" } },
   metadataBase: new URL(SITE_URL),
   applicationName: SITE_NAME,
   generator: "Next.js",
@@ -41,22 +37,10 @@ export const metadata: Metadata = {
   publisher: SITE_NAME,
   referrer: "origin-when-cross-origin",
   category: "technology",
-  alternates: {
-    canonical: "/",
-  },
+  alternates: { canonical: "/" },
   icons: {
-    icon: [
-      {
-        url: "/logo/logo.webp",
-        type: "image/webp",
-      },
-    ],
-    apple: [
-      {
-        url: "/logo/logo.webp",
-        type: "image/webp",
-      },
-    ],
+    icon: [{ url: "/logo/logo.webp", type: "image/webp" }],
+    apple: [{ url: "/logo/logo.webp", type: "image/webp" }],
   },
   robots: {
     index: true,
@@ -86,11 +70,7 @@ export const metadata: Metadata = {
     description: MAIN_SITE_METADATA.description ?? "",
     images: [DEFAULT_OPEN_GRAPH_IMAGE.url],
   },
-  formatDetection: {
-    email: false,
-    address: false,
-    telephone: false,
-  },
+  formatDetection: { email: false, address: false, telephone: false },
 };
 
 const websiteStructuredData = getWebsiteStructuredData();
@@ -99,56 +79,43 @@ const navigationStructuredData = getSiteNavigationStructuredData();
 
 export default async function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+}: Readonly<{ children: React.ReactNode }>) {
   const language = await getCachedLanguage();
   const direction = language === "ar" || language === "ur" ? "rtl" : "ltr";
 
   return (
     <html lang={language} dir={direction} className="scroll-smooth">
-      <head><Script id="devisgon-consent-default" strategy="beforeInteractive" dangerouslySetInnerHTML={{ __html: CONSENT_BOOTSTRAP }} /></head>
+      <head>
+        <Script id="devisgon-consent-default" strategy="beforeInteractive" dangerouslySetInnerHTML={{ __html: CONSENT_BOOTSTRAP }} />
+        <Script
+          id="google-adsense"
+          async
+          strategy="afterInteractive"
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1475874554282017"
+          crossOrigin="anonymous"
+        />
+      </head>
       <body className={`${geistSans.variable} ${geistMono.variable} font-sans antialiased`}>
-        <script
-          id="temporary-local-theme"
-          dangerouslySetInnerHTML={{
-            __html: `
+        <script id="temporary-local-theme" dangerouslySetInnerHTML={{ __html: `
 try {
   var themeKey = "theme";
   var sessionKey = "theme-session";
   var hasOpenSession = window.sessionStorage.getItem(sessionKey) === "active";
-
   if (!hasOpenSession) {
     window.localStorage.removeItem(themeKey);
     window.sessionStorage.setItem(sessionKey, "active");
   }
-
   window.sessionStorage.removeItem(themeKey);
-
   if (window.localStorage.getItem(themeKey) === "dark") {
     document.documentElement.classList.add("dark");
   } else {
     document.documentElement.classList.remove("dark");
   }
 } catch {}
-`,
-          }}
-        />
-        <script
-          id="website-structured-data"
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteStructuredData) }}
-        />
-        <script
-          id="organization-structured-data"
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationStructuredData) }}
-        />
-        <script
-          id="navigation-structured-data"
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(navigationStructuredData) }}
-        />
+` }} />
+        <script id="website-structured-data" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteStructuredData) }} />
+        <script id="organization-structured-data" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationStructuredData) }} />
+        <script id="navigation-structured-data" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(navigationStructuredData) }} />
         <Suspense fallback={null}>
           <NavigationProgress />
           <AnalyticsConsent />
