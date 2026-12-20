@@ -16,7 +16,6 @@ import {
 } from "@/lib/seo";
 import NavigationProgress from "@/components/navigation_progress";
 import { getCachedLanguage } from "@/lib/language";
-import GoogleAdSense from "@/components/google_adsense";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -88,9 +87,9 @@ export default async function RootLayout({
     <html lang={language} dir={direction} className="scroll-smooth">
       <head>
         <Script id="devisgon-consent-default" strategy="beforeInteractive" dangerouslySetInnerHTML={{ __html: CONSENT_BOOTSTRAP }} />
+        <meta name="google-adsense-account" content="ca-pub-1475874554282017" />
       </head>
       <body className={`${geistSans.variable} ${geistMono.variable} font-sans antialiased`}>
-        <GoogleAdSense />
         <script id="temporary-local-theme" dangerouslySetInnerHTML={{ __html: `
 try {
   var themeKey = "theme";
